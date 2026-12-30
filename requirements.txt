@@ -1,0 +1,2 @@
+streamlit>=1.40,<2.0
+biopython>=1.84,<2.0
